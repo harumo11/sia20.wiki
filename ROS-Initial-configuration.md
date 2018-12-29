@@ -27,6 +27,7 @@ sudo rm  /etc/ros/rosdep/sources.list.d/20-default.list
 Type following command.
 ```
 echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
+echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
