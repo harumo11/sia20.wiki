@@ -40,3 +40,44 @@ sudo apt-get install python-rosinstall
 ```
 sudo apt install python-catkin-tools
 ```
+
+## 5. catkin_ws
+### rosdep
+rosdep automatically installs the dependency(library or packages) of a package.
+#### Usage
+```
+cd catkin_ws/src/
+rosdep install package_name
+```
+For example(Trying to install moveit_visual_tools)
+```
+cd catkin_ws/src/
+rosdep install moveit_visual_tools
+```
+**Note**
+Please specify not directory, but package!!
+I strongly recommend that you don't use **tab completion** this time.
+
+For example
+**Correct**
+```
+rosdep install moveit_visual_tools
+```
+**NG**
+```
+rosdep install moveit_visual_tools/
+rosdep install src/moveit_visual_tools/
+```
+If you specify directory, you get following error
+```
+ERROR: Rosdep cannot find all required resources to answer your query
+Missing resource sia20
+ROS path [0]=/opt/ros/melodic/share/ros
+ROS path [1]=/home/robot/catkin_ws/src/franka_description
+ROS path [2]=/home/robot/catkin_ws/src/gazebo_ros_demos/custom_plugin_tutorial
+ROS path [3]=/home/robot/catkin_ws/src/industrial_core/industrial_core
+ROS path [4]=/home/robot/catkin_ws/src/industrial_core/industrial_deprecated
+.
+.
+.
+```
