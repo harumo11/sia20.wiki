@@ -47,3 +47,12 @@ your_robot_moveit.launch
     |
     |-- <include> moveit_rviz.launch
 ```
+
+## 6. launch!
+```
+roslaunch your_new_pkg your_robot_moveit.launch
+```
+
+**Note** 
+When you run roslaunch with your_robot_moveit.launch, `TAB completion` dosen't work.
+To solve the problem, run `catkin build` and run new terminal and then try to run roslaunch.
